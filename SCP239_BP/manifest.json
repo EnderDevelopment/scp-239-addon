@@ -1,0 +1,27 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SCP-239 Add-on",
+    "description": "A tameable humanoid SCP-239 that protects itself with resistance, regeneration, teleportation and lightning.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "entry": "scripts/main.js",
+      "version": "1.0.0",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" }
+      ]
+    }
+  ]
+}

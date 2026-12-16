@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SCP-239 Add-on Resources",
+    "description": "Visuals for the SCP-239 mob: purple hat and cape on a humanoid model.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    }
+  ]
+}

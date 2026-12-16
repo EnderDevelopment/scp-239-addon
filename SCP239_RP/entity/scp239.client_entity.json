@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "enddev:scp239",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/scp239"
+      },
+      "geometry": {
+        "default": "geometry.scp239"
+      },
+      "render_controllers": ["controller.render.scp239"],
+      "spawn_egg": {
+        "base_color": "#7b2fbe",
+        "overlay_color": "#3d1a5c"
+      }
+    }
+  }
+}
